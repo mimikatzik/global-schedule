@@ -1,0 +1,84 @@
+[
+  {
+    "course": 1,
+    "courseName": "1 курс",
+    "directions": [
+      { "name": "Прикладная информатика", "shortName": "Прикладная информатика", "profiles": [
+        { "name": "ИСиП", "shortName": "ИСиП", "subgroups": 2 },
+        { "name": "ПИвЭиУ", "shortName": "ПИвЭиУ", "subgroups": 2 }
+      ]},
+      { "name": "Информационные системы и технологии", "shortName": "ИСиТ", "profiles": [
+        { "name": "ИСиТ", "shortName": "ИСиТ", "subgroups": 2 }
+      ]},
+      { "name": "Информационная безопасность", "shortName": "ИБ", "profiles": [
+        { "name": "БКС", "shortName": "БКС", "subgroups": 1 }
+      ]},
+      { "name": "Программная инженерия", "shortName": "Программная инженерия", "profiles": [
+        { "name": "РПИС", "shortName": "РПИС", "subgroups": 2 },
+        { "name": "ПОВТиАС", "shortName": "ПОВТиАС", "subgroups": 2 },
+        { "name": "РПОиПИИ", "shortName": "РПОиПИИ", "subgroups": 2 }
+      ]}
+    ]
+  },
+  {
+    "course": 2,
+    "courseName": "2 курс",
+    "directions": [
+      { "name": "Прикладная информатика", "shortName": "Прикладная информатика", "profiles": [
+        { "name": "ИСиП", "shortName": "ИСиП", "subgroups": 2 },
+        { "name": "ПИвЭиУ", "shortName": "ПИвЭиУ", "subgroups": 2 }
+      ]},
+      { "name": "Информационные системы и технологии", "shortName": "ИСиТ", "profiles": [
+        { "name": "ИСиТ", "shortName": "ИСиТ", "subgroups": 2 }
+      ]},
+      { "name": "Информационная безопасность", "shortName": "ИБ", "profiles": [
+        { "name": "БКС", "shortName": "БКС", "subgroups": 2 }
+      ]},
+      { "name": "Программная инженерия", "shortName": "Программная инженерия", "profiles": [
+        { "name": "РПИС", "shortName": "РПИС", "subgroups": 2 },
+        { "name": "ПОВТиАС", "shortName": "ПОВТиАС", "subgroups": 2 },
+        { "name": "РПОиПИИ", "shortName": "РПОиПИИ", "subgroups": 2 }
+      ]}
+    ]
+  },
+  {
+    "course": 3,
+    "courseName": "3 курс",
+    "directions": [
+      { "name": "Прикладная информатика", "shortName": "Прикладная информатика", "profiles": [
+        { "name": "ИСиП", "shortName": "ИСиП", "subgroups": 2 },
+        { "name": "ПИвЭиУ", "shortName": "ПИвЭиУ", "subgroups": 2 }
+      ]},
+      { "name": "Информационные системы и технологии", "shortName": "ИСиТ", "profiles": [
+        { "name": "ИСиТ", "shortName": "ИСиТ", "subgroups": 2 }
+      ]},
+      { "name": "Информационная безопасность", "shortName": "ИБ", "profiles": [
+        { "name": "БКС", "shortName": "БКС", "groups": 2, "subgroupCounts": [2, 1] }
+      ]},
+      { "name": "Программная инженерия", "shortName": "Программная инженерия", "profiles": [
+        { "name": "РПИС", "shortName": "РПИС", "subgroups": 2 },
+        { "name": "ПОВТиАС", "shortName": "ПОВТиАС", "subgroups": 2 }
+      ]}
+    ]
+  },
+  {
+    "course": 4,
+    "courseName": "4 курс",
+    "directions": [
+      { "name": "Прикладная информатика", "shortName": "Прикладная информатика", "profiles": [
+        { "name": "ИСиП", "shortName": "ИСиП", "subgroups": 2 },
+        { "name": "ПИвЭиУ", "shortName": "ПИвЭиУ", "subgroups": 2 }
+      ]},
+      { "name": "Информационные системы и технологии", "shortName": "ИСиТ", "profiles": [
+        { "name": "ИСиТ", "shortName": "ИСиТ", "subgroups": 2 }
+      ]},
+      { "name": "Информационная безопасность", "shortName": "ИБ", "profiles": [
+        { "name": "БКС", "shortName": "БКС", "groups": 2, "subgroupCounts": [2, 1] }
+      ]},
+      { "name": "Программная инженерия", "shortName": "Программная инженерия", "profiles": [
+        { "name": "РПИС", "shortName": "РПИС", "subgroups": 2 },
+        { "name": "ПОВТиАС", "shortName": "ПОВТиАС", "subgroups": 2 }
+      ]}
+    ]
+  }
+]
